@@ -6,6 +6,8 @@ The module is used by store owners who want to record demand for out-of-stock pr
 
 Product page: [kishansavaliya.com/magento-2-low-stock-notification.html](https://kishansavaliya.com/magento-2-low-stock-notification.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Subscription form rendered by `Panth\LowStockNotification\Block\StockAlert` on `catalog_product_view` when the module is enabled and the product is not salable.
@@ -181,7 +183,7 @@ The table `panth_stock_alert` and the `lowstocknotification/*` rows in `core_con
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-low-stock-notification.html](https://kishansavaliya.com/magento-2-low-stock-notification.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issue tracker](https://github.com/mage2sk/module-low-stock-notification/issues)
 
