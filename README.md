@@ -183,7 +183,7 @@ The table `panth_stock_alert` and the `lowstocknotification/*` rows in `core_con
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-low-stock-notification.html](https://kishansavaliya.com/magento-2-low-stock-notification.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issue tracker](https://github.com/mage2sk/module-low-stock-notification/issues)
 
