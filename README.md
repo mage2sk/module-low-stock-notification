@@ -187,6 +187,10 @@ The table `panth_stock_alert` and the `lowstocknotification/*` rows in `core_con
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issue tracker](https://github.com/mage2sk/module-low-stock-notification/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) is written for store administrators and covers installation, configuration, the admin dashboard, managing alerts, how the cron job works, the storefront behaviour, email template customization and troubleshooting.
